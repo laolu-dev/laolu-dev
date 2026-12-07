@@ -29,7 +29,7 @@
 </table>
 </div>
 
-- 🚗 Building **Fortel** at 234Drive, a Flutter app for vehicle management and diagnostics with live data and 5,000+ fault codes over REST and WebSockets
+- 🚗 Built and shipped **Fortel** at 234Drive, a Flutter app for vehicle health monitoring that is now live on the App Store and Google Play, with live data and 5,000+ fault codes over REST and WebSockets
 - 🏗️ I enjoy the unglamorous parts: **clean architecture, CI/CD pipelines, crash monitoring** and making screens load faster
 - 🚀 3+ years shipping Flutter apps across **fintech, automotive, healthtech and agritech**
 - 🌱 Currently learning **React Native**
@@ -66,8 +66,12 @@
     <td width="50%" valign="top">
       <img src="./assets/projects/fortel.png" alt="Fortel" width="100%" />
       <h3>🚗 Fortel</h3>
-      <sub><b>234Drive</b> · in development</sub>
-      <p>Cross-platform app for vehicle management and diagnostics: VIN lookup, document scanning, live data monitoring, system scans and 5,000+ trouble codes. Its CI/CD pipeline has shipped 16+ releases.</p>
+      <sub><b>234Drive</b> · live on iOS &amp; Android</sub>
+      <p>Vehicle health monitoring app. It pairs with a Fortel tracking device to stream live vehicle data, sends push alerts for 5,000+ fault codes, keeps a scan history per vehicle and tracks document renewals. Its CI/CD pipeline has shipped 16+ releases.</p>
+      <p>
+        <a href="https://apps.apple.com/ng/app/fortel-vehicle-health-monitor/id6820770106"><img src="https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white" alt="Download on the App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.drive234.fortel"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/BLoC-02569B?style=flat-square" />
@@ -93,12 +97,14 @@
       <img src="./assets/projects/agsol.png" alt="AgSol" width="100%" />
       <h3>🌾 AgSol</h3>
       <sub>AI precision agriculture</sub>
-      <p>A responsive Flutter Web platform with 20+ screens: farm boundary uploads (SHP, GeoJSON, KML), map-based parcel dashboards, and AI crop classification, health monitoring and yield forecasting. Its backend is being built in Spring Boot.</p>
+      <p>A responsive Flutter Web platform with 20+ screens: farm boundary uploads (SHP, GeoJSON, KML), map-based parcel dashboards with surveillance history, an AI assistant, and AI crop classification, health monitoring and yield forecasting. Its backend is built in Spring Boot with PostgreSQL.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter%20Web-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square" />
+        <img src="https://img.shields.io/badge/AutoRoute-5C6BC0?style=flat-square" />
         <img src="https://img.shields.io/badge/Syncfusion%20Maps-FF6F00?style=flat-square" />
         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -119,10 +125,13 @@
       <img src="./assets/projects/dialink.png" alt="Dialink" width="100%" />
       <h3>📅 <a href="https://github.com/laolu-dev/dialink">Dialink</a></h3>
       <sub>Medical appointment booking</sub>
-      <p>A full-stack appointment booking app with a Flutter client and a Spring Boot backend (in progress, replacing the original Node.js/Express version). It stores sensitive data encrypted, following HIPAA/GDPR principles.</p>
+      <p>A full-stack appointment booking app. Patients find a doctor and book, reschedule or cancel visits in a Flutter app with Google sign-in, seven themes (two for accessibility) in light and dark, and layouts for phones, tablets and iPhone Duo. Its Spring Boot and PostgreSQL backend is in progress, replacing the original Node.js/Express version, which stored sensitive data encrypted following HIPAA/GDPR principles.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square" />
+        <img src="https://img.shields.io/badge/go__router-02569B?style=flat-square" />
         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
   </tr>
