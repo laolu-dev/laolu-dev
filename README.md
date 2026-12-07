@@ -97,14 +97,14 @@
       <img src="./assets/projects/agsol.png" alt="AgSol" width="100%" />
       <h3>🌾 AgSol</h3>
       <sub>AI precision agriculture</sub>
-      <p>A responsive Flutter Web platform with 20+ screens: farm boundary uploads (SHP, GeoJSON, KML), map-based parcel dashboards with surveillance history, an AI assistant, and AI crop classification, health monitoring and yield forecasting. Its backend is built in Spring Boot with PostgreSQL.</p>
+      <p>A responsive Flutter Web platform with 20+ screens: farm boundary uploads (SHP, GeoJSON, KML), map-based parcel dashboards with surveillance history, an AI assistant, and AI crop classification, health monitoring and yield forecasting. Its Spring Boot backend runs on Supabase (PostgreSQL and file storage) and deploys to a dev environment through GitHub Actions with Flyway migrations.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter%20Web-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square" />
         <img src="https://img.shields.io/badge/AutoRoute-5C6BC0?style=flat-square" />
         <img src="https://img.shields.io/badge/Syncfusion%20Maps-FF6F00?style=flat-square" />
         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -125,7 +125,7 @@
       <img src="./assets/projects/dialink.png" alt="Dialink" width="100%" />
       <h3>📅 <a href="https://github.com/laolu-dev/dialink">Dialink</a></h3>
       <sub>Medical appointment booking</sub>
-      <p>A full-stack appointment booking app. Patients find a doctor and book, reschedule or cancel visits in a Flutter app with Google sign-in, seven themes (two for accessibility) in light and dark, and layouts for phones, tablets and iPhone Duo. Its Spring Boot and PostgreSQL backend is in progress, replacing the original Node.js/Express version, which stored sensitive data encrypted following HIPAA/GDPR principles.</p>
+      <p>A full-stack appointment booking app. Patients find a doctor and book, reschedule or cancel visits in a Flutter app with Google sign-in, seven themes (two for accessibility) in light and dark, and layouts for phones, tablets and iPhone Duo. Its new Spring Boot and PostgreSQL backend, replacing the original Node.js/Express version, encrypts patient health data, enforces row-level security and requires authenticator-app MFA for providers and admins. It runs in a dev environment ahead of production.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square" />
